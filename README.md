@@ -2,6 +2,8 @@
 
 A full-stack personal finance platform built with Next.js, Node.js, PostgreSQL, and Plaid.
 
+Check it out here: https://finance-platform-frontend-phi.vercel.app/dashboard
+
 ## Features
 
 - **Bank account linking** via Plaid Link (12,000+ institutions)
